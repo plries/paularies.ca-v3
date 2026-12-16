@@ -38,7 +38,7 @@ export const Card = ({
             {title}
           </p>
 
-          <p className="text-sm! font-light tracking-normal text-olive-600 dark:text-olive-400">
+          <p className="text-sm! font-light text-olive-600 dark:text-olive-400">
             {description}
           </p>
         </>

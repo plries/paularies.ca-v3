@@ -1,8 +1,40 @@
 import { CardProps } from "@/app/components/Card/types";
+import { TimelineProps } from "@/app/components/Timeline/types";
 import afleuries from "@/public/images/web/afleuries.png";
 import jakhaus from "@/public/images/web/jakhaus.png";
 
 export const WEB_CONST = {
+  EXPERIENCE: [
+    {
+      title: "software developer / quality assurance",
+      companies: [
+        {
+          name: "Simuhealth",
+          href: "https://simu.health"
+        }
+      ],
+      date: "apr 2025 - present"
+    },
+    {
+      title: "freelance",
+      date: "feb 2025 - dec 2026"
+    },
+    {
+      title: "design intern",
+      companies: [
+        {
+          name: "Convergence",
+          href: "https://cctech.io"
+        },
+        {
+          name: "Pixel Ramen",
+          href: "http://pixelramen.io"
+        }
+      ],
+      date: "jan 2025 - mar 2025"
+    }
+  ] as TimelineProps[],
+  
   PROJECTS: [
     {
       image: afleuries,

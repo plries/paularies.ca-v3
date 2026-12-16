@@ -7,7 +7,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <Nav />
       </div>
 
-      <div className="col-span-full col-start-1 flex flex-col gap-4 pb-24 md:col-span-3">
+      <div className="col-span-full col-start-1 flex flex-col gap-10 pb-24 md:col-span-3">
         {children}
       </div>
     </div>
