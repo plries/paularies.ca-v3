@@ -7,13 +7,13 @@ export default function HomePage() {
       <Image
         src={HOME_CONST.IMAGES.TOFINO.SRC}
         alt={HOME_CONST.IMAGES.TOFINO.ALT}
-        className="h-full w-full overflow-hidden rounded-lg object-cover"
+        className="h-full w-full overflow-hidden rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
       />
 
       <Image
         src={HOME_CONST.IMAGES.SHIBUYA.SRC}
         alt={HOME_CONST.IMAGES.SHIBUYA.ALT}
-        className="col-span-2 h-full w-full rounded-lg object-cover"
+        className="col-span-2 h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
       />
     </div>
   );

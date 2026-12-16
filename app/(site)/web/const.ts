@@ -16,5 +16,5 @@ export const WEB_CONST = {
       description: "homepage and a sleek CMS for a media agency",
       href: "https://jakhaus.ca"
     },
-  ]  as CardProps[]
+  ] as CardProps[]
 }
