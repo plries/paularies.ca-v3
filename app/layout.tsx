@@ -1,4 +1,5 @@
-// import { Analytics } from "@vercel/analytics/next";
+import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import { Wrapper } from "./components";
 import { manrope, instrumentSerif, dmMono } from "./fonts";
 import "./globals.css";
@@ -11,11 +12,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${manrope.variable} ${instrumentSerif.variable} ${dmMono.variable} bg-olive-200 dark:bg-olive-800`}
+      className={`${manrope.variable} ${instrumentSerif.variable} ${dmMono.variable} bg-olive-50 dark:bg-olive-950`}
       suppressHydrationWarning
     >
       <head>
-        <script
+        <Script
+          id="theme-init"
+          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
             __html: `
             (function() {
@@ -33,7 +36,7 @@ export default function RootLayout({
       </head>
       <body>
         <Wrapper>{children}</Wrapper>
-        {/* <Analytics /> */}
+        <Analytics />
       </body>
     </html>
   );
