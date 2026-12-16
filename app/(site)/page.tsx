@@ -1,5 +1,20 @@
-import { Home } from "@/app/(site)/home/components";
+import Image from "next/image";
+import { HOME_CONST } from "./const";
 
 export default function HomePage() {
-  return <Home />;
+  return (
+    <div className="grid grid-cols-3 gap-2">
+      <Image
+        src={HOME_CONST.IMAGES.TOFINO.SRC}
+        alt={HOME_CONST.IMAGES.TOFINO.ALT}
+        className="h-full w-full overflow-hidden rounded-lg object-cover"
+      />
+
+      <Image
+        src={HOME_CONST.IMAGES.SHIBUYA.SRC}
+        alt={HOME_CONST.IMAGES.SHIBUYA.ALT}
+        className="col-span-2 h-full w-full rounded-lg object-cover"
+      />
+    </div>
+  );
 }

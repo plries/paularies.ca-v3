@@ -5,9 +5,7 @@ import {
   UserIcon,
 } from "@phosphor-icons/react";
 
-export const SITE_CONST = {
-  TITLE: "paul aries",
-
+export const NAV_CONST = {
   LINKS: [
     {
       label: "web",

@@ -1,7 +1,7 @@
 import tofino from "@/public/images/tofino.jpg";
 import shibuya from "@/public/images/shibuya.jpg";
 
-export const INDEX_CONST = {
+export const HOME_CONST = {
   IMAGES: {
     TOFINO: {
       SRC: tofino,
