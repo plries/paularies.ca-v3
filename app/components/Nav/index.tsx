@@ -15,7 +15,7 @@ export const Nav = () => {
         <Link
           href="/"
           className={
-            "flex w-fit items-center gap-2 duration-300 ease-in-out group-has-[a:hover]:opacity-75 hover:opacity-100! " +
+            "flex w-fit items-center gap-2 duration-300 ease-in-out can-hover:group-has-[a:hover]:opacity-75 hover:opacity-100! " +
             (!!hook.section ? "opacity-75" : "opacity-100!")
           }
         >
@@ -27,14 +27,14 @@ export const Nav = () => {
           <span className="sr-only">{NAV_CONST.TITLE}</span>
         </Link>
 
-        <ul>
+        <ul className="flex flex-row justify-between md:flex-col">
           {NAV_CONST.LINKS.map((link) => (
             <li key={link.url}>
               <Link
                 aria-current={link.label === hook.section ? "page" : undefined}
                 href={link.url}
                 className={
-                  "flex w-fit items-center gap-1 duration-300 ease-in-out group-has-[a:hover]:opacity-75 hover:opacity-100! " +
+                  "flex w-fit items-center gap-1 duration-300 ease-in-out can-hover:group-has-[a:hover]:opacity-75 hover:opacity-100! " +
                   (link.label === hook.section ? "opacity-100!" : "opacity-75")
                 }
               >

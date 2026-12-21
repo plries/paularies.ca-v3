@@ -10,7 +10,7 @@ export const Card = ({
   type = "image",
 }: CardProps) => {
   const content = (
-    <li className="list-none">
+    <>
       <div className="overflow-hidden rounded-lg border border-olive-950/5 bg-olive-950/2 shadow-sm dark:border-olive-50/5 dark:bg-olive-50/2">
         {type === "image" && image && title && (
           <Image src={image} alt={title} />
@@ -45,14 +45,14 @@ export const Card = ({
           </p>
         </>
       )}
-    </li>
+    </>
   );
 
   const cardClass =
-    "flex flex-col transition-opacity duration-300 ease-in-out group-has-[div:hover]:opacity-75 hover:opacity-100!";
+    "flex flex-col transition-opacity duration-300 ease-in-out can-hover:group-has-[div:hover]:opacity-75 hover:opacity-100!";
 
   return (
-    <div>
+    <li className="list-none">
       {href && type === "image" ? (
         <Link
           href={href}
@@ -65,6 +65,6 @@ export const Card = ({
       ) : (
         <div className={cardClass}>{content}</div>
       )}
-    </div>
+    </li>
   );
 };

@@ -29,7 +29,7 @@ export default function HomePage() {
           {HOME_CONST.DESCRIPTION}
         </p>
 
-        <div className="aspect-video w-full rounded-lg bg-[url('/images/ascii/light.jpg')] bg-cover bg-bottom opacity-50 mix-blend-darken dark:bg-[url('/images/ascii/dark.jpg')] dark:mix-blend-lighten" />
+        <div className="aspect-video w-full bg-[url('/images/ascii/light.jpg')] bg-cover bg-bottom opacity-50 mix-blend-darken dark:bg-[url('/images/ascii/dark.jpg')] dark:mix-blend-lighten" />
       </div>
     </>
   );

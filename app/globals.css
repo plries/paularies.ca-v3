@@ -2,6 +2,12 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@custom-variant can-hover {
+  @media (hover: hover) {
+    @slot;
+  }
+}
+
 @theme {
   /* typography */
   --font-manrope: "Hanken Grotesk", sans-serif;
