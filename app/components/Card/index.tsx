@@ -12,7 +12,7 @@ export const Card = ({
 }: CardProps) => {
   const content = (
     <>
-      <div className="overflow-hidden rounded-lg border border-olive-950/5 bg-olive-950/2 shadow-sm dark:border-olive-50/5 dark:bg-olive-50/2">
+      <div className="isolate overflow-hidden rounded-lg border border-olive-950/5 bg-olive-950/2 shadow-sm dark:border-olive-50/5 dark:bg-olive-50/2">
         <Image src={image} alt={title} />
       </div>
 
@@ -37,7 +37,7 @@ export const Card = ({
   );
 
   const cardClass =
-    "flex flex-col transition-opacity duration-300 ease-in-out can-hover:group-has-[div:hover]:opacity-75 hover:opacity-100!";
+    "flex flex-col can-hover:transition-opacity can-hover:duration-300 can-hover:ease-in-out can-hover:group-has-[div:hover]:opacity-75 hover:opacity-100!";
 
   return (
     <FadeIn as="li" delay={delay} inView className="list-none">
