@@ -15,6 +15,10 @@ export const DESIGN_CONST = {
       title: "mc"
     },
     {
+      image: milkfish,
+      title: "milkfish"
+    },
+    {
       image: pajama,
       title: "pajama"
     },
@@ -29,10 +33,6 @@ export const DESIGN_CONST = {
     {
       image: island,
       title: "island"
-    },
-    {
-      image: milkfish,
-      title: "milkfish"
     },
   ] as CardProps[]
 }

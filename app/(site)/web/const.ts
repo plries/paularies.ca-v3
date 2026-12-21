@@ -2,6 +2,7 @@ import { CardProps } from "@/app/components/Card/types";
 import { TimelineProps } from "@/app/components/Timeline/types";
 import afleuries from "@/public/images/web/afleuries.png";
 import jakhaus from "@/public/images/web/jakhaus.png";
+import nedphones from "@/public/images/web/nedphones.png";
 
 export const WEB_CONST = {
   TITLE: "web",
@@ -50,5 +51,11 @@ export const WEB_CONST = {
       description: "homepage and a sleek CMS for a media agency",
       href: "https://jakhaus.ca"
     },
+    {
+      image: nedphones,
+      title: "nedphones",
+      description: "simple site to showcase my current music taste",
+      href: "https://nedphones.vercel.app"
+    }
   ] as CardProps[]
 }

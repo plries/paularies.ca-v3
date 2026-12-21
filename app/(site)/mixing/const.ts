@@ -1,23 +1,29 @@
 import { CardProps } from "@/app/components/Card/types";
+import septmix from "@/public/images/mixing/septmix.jpg";
+import vol1 from "@/public/images/mixing/vol1.jpg";
+import vol0 from "@/public/images/mixing/vol0.jpg";
 
 export const MIXING_CONST = {
   TITLE: "mixing",
 
   PROJECTS: [
     {
-      href: "https://www.youtube.com/embed/kgtefatwMHo",
+      image: septmix,
       title: "september mix",
-      type: "video"
+      description: "09/04/2026",
+      href: "https://www.youtube.com/watch?v=kgtefatwMHo",
     },
     {
-      href: "https://www.youtube.com/embed/p_lrpAygylo",
+      image: vol1,
       title: "shake the room: vol. 1",
-      type: "video"
+      description: "10/03/2026",
+      href: "https://www.youtube.com/watch?v=p_lrpAygylo",
     },
     {
-      href: "https://www.youtube.com/embed/-87-YN_FTus",
+      image: vol0,
       title: "shake the room: listening party",
-      type: "video"
+      description: "06/27/2026",
+      href: "https://www.youtube.com/watch?v=-87-YN_FTus",
     },
   ] as CardProps[]
 };
