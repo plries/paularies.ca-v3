@@ -40,7 +40,7 @@ export const Card = ({
     "flex flex-col can-hover:transition-opacity can-hover:duration-300 can-hover:ease-in-out can-hover:group-has-[div:hover]:opacity-75 hover:opacity-100!";
 
   return (
-    <FadeIn as="li" delay={delay} inView className="list-none">
+    <FadeIn delay={delay} inView className="list-none">
       {href ? (
         <Link
           href={href}
