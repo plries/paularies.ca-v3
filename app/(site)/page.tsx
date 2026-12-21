@@ -29,17 +29,7 @@ export default function HomePage() {
         </FadeIn>
       </div>
 
-      <div className="relative bg-olive-50 dark:bg-olive-950">
-        <p className="absolute top-0 left-0 whitespace-pre-line">
-          {HOME_CONST.DESCRIPTION}
-        </p>
-
-        <FadeIn
-          delay={0.3}
-          inView
-          className="aspect-video w-full bg-[url('/images/ascii/light.jpg')] bg-cover bg-bottom opacity-50 mix-blend-darken dark:bg-[url('/images/ascii/dark.jpg')] dark:mix-blend-lighten"
-        />
-      </div>
+      <p className="whitespace-pre-line">{HOME_CONST.DESCRIPTION}</p>
     </>
   );
 }
