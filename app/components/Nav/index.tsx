@@ -25,7 +25,7 @@ export const Nav = () => {
           <PaWordmark />
         </Link>
 
-        <ul>
+        <ul className="flex justify-between md:flex-col">
           {NAV_CONST.LINKS.map((link) => (
             <li key={link.url}>
               <Link

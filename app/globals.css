@@ -77,6 +77,10 @@
 
 /* base typography */
 
+html {
+  overflow-y: scroll;
+}
+
 body {
   font-family: var(--font-manrope);
   color: var(--text);
