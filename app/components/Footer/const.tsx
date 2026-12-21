@@ -9,7 +9,7 @@ export const FOOTER_CONST = {
     {
       ICON: GithubLogoIcon,
       NAME: "github",
-      URL: "https://github.com/paularies",
+      URL: "https://github.com/plries",
     },
     {
       ICON: LinkedinLogoIcon,
