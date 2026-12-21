@@ -12,4 +12,6 @@ export const HOME_CONST = {
       ALT: "paul at shibuya crossing",
     },
   },
+
+  DESCRIPTION: "designer + developer + artist \ncurrently a software dev @ Simuhealth",
 };

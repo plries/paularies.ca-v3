@@ -26,9 +26,9 @@ export const NAV_CONST = {
   ],
 
   ICONS: {
-    web: <CodeIcon size={20} />,
-    design: <BoundingBoxIcon size={20} />,
-    mixing: <HeadphonesIcon size={20} />,
-    info: <UserIcon size={20} />,
+    web: <CodeIcon size={16} />,
+    design: <BoundingBoxIcon size={16} />,
+    mixing: <HeadphonesIcon size={16} />,
+    info: <UserIcon size={16} />,
   },
 };

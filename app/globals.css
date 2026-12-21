@@ -98,23 +98,6 @@ code {
   line-height: calc(1.3em);
 }
 
-@media screen and (min-width: 768px) {
-  p,
-  a,
-  li,
-  button {
-    font-size: 1rem;
-  }
-}
-
-@media screen and (min-width: 1024px) {
-  p,
-  a,
-  li,
-  button {
-    font-size: 1.125rem;
-  }
-}
 
 strong {
   color: var(--text-strong);

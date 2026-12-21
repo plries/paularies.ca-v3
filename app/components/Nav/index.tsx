@@ -10,37 +10,41 @@ export const Nav = () => {
   const hook = useNav();
 
   return (
-    <div className="group top-4 flex flex-col gap-2 md:fixed">
-      <Link
-        href="/"
-        className={
-          "flex w-fit items-center gap-2 duration-300 ease-in-out group-has-[a:hover]:opacity-75 hover:opacity-100! " +
-          (!!hook.section ? "opacity-75" : "opacity-100!")
-        }
-      >
-        <span className="motion-safe:animate-[spin_12s_linear_infinite]">
-          <PaStar />
-        </span>
-        <PaWordmark />
-      </Link>
+    <div className="group sticky top-4 z-10 w-full self-start">
+      <div className="relative flex flex-col gap-2">
+        <Link
+          href="/"
+          className={
+            "flex w-fit items-center gap-2 duration-300 ease-in-out group-has-[a:hover]:opacity-75 hover:opacity-100! " +
+            (!!hook.section ? "opacity-75" : "opacity-100!")
+          }
+        >
+          <span className="motion-safe:animate-[spin_12s_linear_infinite]">
+            <PaStar />
+          </span>
+          <PaWordmark />
+        </Link>
 
-      <ul>
-        {NAV_CONST.LINKS.map((link) => (
-          <li key={link.url}>
-            <Link
-              href={link.url}
-              className={
-                "flex w-fit items-center gap-1 duration-300 ease-in-out group-has-[a:hover]:opacity-75 hover:opacity-100! " +
-                (link.label === hook.section ? "opacity-100!" : "opacity-75")
-              }
-            >
-              {link.label === hook.section &&
-                NAV_CONST.ICONS[hook.section as keyof typeof NAV_CONST.ICONS]}
-              {link.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
+        <ul>
+          {NAV_CONST.LINKS.map((link) => (
+            <li key={link.url}>
+              <Link
+                href={link.url}
+                className={
+                  "flex w-fit items-center gap-1 duration-300 ease-in-out group-has-[a:hover]:opacity-75 hover:opacity-100! " +
+                  (link.label === hook.section ? "opacity-100!" : "opacity-75")
+                }
+              >
+                {link.label === hook.section &&
+                  NAV_CONST.ICONS[hook.section as keyof typeof NAV_CONST.ICONS]}
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        <div className="mask-to-b-gradient absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-olive-50 backdrop-blur-md dark:bg-olive-950" />
+      </div>
     </div>
   );
 };

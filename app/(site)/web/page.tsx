@@ -4,7 +4,7 @@ import { WEB_CONST } from "./const";
 export default function WebPage() {
   return (
     <>
-      <div className="flex flex-col gap-4 rounded-lg border border-olive-950/5 p-4 shadow-sm dark:border-olive-50/5">
+      <div className="flex flex-col gap-4">
         {WEB_CONST.EXPERIENCE.map((experience, index) => (
           <Timeline key={index} {...experience} />
         ))}
