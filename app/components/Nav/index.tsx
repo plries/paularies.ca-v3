@@ -10,14 +10,11 @@ export const Nav = () => {
   const hook = useNav();
 
   return (
-    <div className="group sticky top-4 z-10 w-full self-start">
-      <nav className="relative flex flex-col gap-2">
+    <div className="group sticky top-4 z-10 w-full transform-gpu self-start">
+      <nav className="relative flex flex-col gap-4 md:gap-2">
         <Link
           href="/"
-          className={
-            "flex w-fit items-center gap-2 duration-300 ease-in-out can-hover:group-has-[a:hover]:opacity-75 hover:opacity-100! " +
-            (!!hook.section ? "opacity-75" : "opacity-100!")
-          }
+          className="flex w-fit items-center gap-2 duration-300 ease-in-out"
         >
           <span className="motion-safe:animate-[spin_12s_linear_infinite]">
             <PaStar />
@@ -34,7 +31,7 @@ export const Nav = () => {
                 aria-current={link.label === hook.section ? "page" : undefined}
                 href={link.url}
                 className={
-                  "flex w-fit items-center gap-1 duration-300 ease-in-out can-hover:group-has-[a:hover]:opacity-75 hover:opacity-100! " +
+                  "can-hover:group-has-[a:hover]:opacity-75 flex w-fit items-center gap-1 duration-300 ease-in-out hover:opacity-100! " +
                   (link.label === hook.section ? "opacity-100!" : "opacity-75")
                 }
               >
@@ -47,7 +44,7 @@ export const Nav = () => {
         </ul>
 
         <div
-          className="mask-to-b-gradient absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-olive-50 backdrop-blur-md dark:bg-olive-950"
+          className="absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-gradient-to-b from-olive-50 to-transparent dark:from-olive-950"
           aria-hidden="true"
         />
       </nav>
