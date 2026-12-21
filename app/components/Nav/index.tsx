@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { motion } from "motion/react";
 import { NAV_CONST } from "./const";
 import { PaWordmark } from "@/public/logo/PaWordmark";
 import { PaStar } from "@/public/logo/PaStar";
@@ -11,7 +12,12 @@ export const Nav = () => {
 
   return (
     <div className="group sticky top-4 z-10 w-full self-start">
-      <nav className="relative flex flex-col gap-4 md:gap-2">
+      <motion.nav
+        className="relative flex flex-col gap-4 md:gap-2"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.6, ease: "easeInOut" }}
+      >
         <Link
           href="/"
           className="flex w-fit items-center gap-2 duration-300 ease-in-out"
@@ -47,7 +53,7 @@ export const Nav = () => {
           className="absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-gradient-to-b from-olive-50 to-transparent dark:from-olive-950"
           aria-hidden="true"
         />
-      </nav>
+      </motion.nav>
     </div>
   );
 };

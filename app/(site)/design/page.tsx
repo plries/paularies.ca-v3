@@ -12,14 +12,14 @@ export default function DesignPage() {
         <ul className="group flex flex-col gap-4">
           {DESIGN_CONST.PROJECTS.filter((_, index) => index % 2 === 0).map(
             (project, index) => (
-              <Card key={index} {...project} />
+              <Card key={index} {...project} delay={(index + 1) * 0.1} />
             ),
           )}
         </ul>
         <ul className="group flex flex-col gap-4">
           {DESIGN_CONST.PROJECTS.filter((_, index) => index % 2 === 1).map(
             (project, index) => (
-              <Card key={index} {...project} />
+              <Card key={index} {...project} delay={(index + 1) * 0.1} />
             ),
           )}
         </ul>

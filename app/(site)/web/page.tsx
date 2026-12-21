@@ -16,7 +16,7 @@ export default function WebPage() {
 
       <ul className="group flex flex-col gap-10">
         {WEB_CONST.PROJECTS.map((project, index) => (
-          <Card key={index} {...project} />
+          <Card key={index} {...project} delay={(index + 1) * 0.1} />
         ))}
       </ul>
     </>

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { INFO_CONST } from "./const";
+import { FadeIn } from "@/app/components/FadeIn";
 
 export { metadata } from "./metadata";
 
@@ -11,35 +12,65 @@ export default function InfoPage() {
       <p className="whitespace-pre-line">{INFO_CONST.DESCRIPTION}</p>
 
       <div className="grid grid-cols-3 gap-2">
-        <Image
-          src={INFO_CONST.IMAGES.FAM.SRC}
-          alt={INFO_CONST.IMAGES.FAM.ALT}
-          className="col-span-2 h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
-        />
+        <FadeIn
+          className="col-span-2 overflow-hidden rounded-lg border border-olive-950/5 shadow-sm dark:border-olive-50/5"
+          inView
+          delay={0.1}
+        >
+          <Image
+            src={INFO_CONST.IMAGES.FAM.SRC}
+            alt={INFO_CONST.IMAGES.FAM.ALT}
+            className="h-full w-full object-cover"
+          />
+        </FadeIn>
 
-        <Image
-          src={INFO_CONST.IMAGES.ROADTRIP.SRC}
-          alt={INFO_CONST.IMAGES.ROADTRIP.ALT}
-          className="h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
-        />
+        <FadeIn
+          className="overflow-hidden rounded-lg border border-olive-950/5 shadow-sm dark:border-olive-50/5"
+          inView
+          delay={0.2}
+        >
+          <Image
+            src={INFO_CONST.IMAGES.ROADTRIP.SRC}
+            alt={INFO_CONST.IMAGES.ROADTRIP.ALT}
+            className="h-full w-full object-cover"
+          />
+        </FadeIn>
 
-        <Image
-          src={INFO_CONST.IMAGES.ME.SRC}
-          alt={INFO_CONST.IMAGES.ME.ALT}
-          className="h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
-        />
+        <FadeIn
+          className="overflow-hidden rounded-lg border border-olive-950/5 shadow-sm dark:border-olive-50/5"
+          inView
+          delay={0.3}
+        >
+          <Image
+            src={INFO_CONST.IMAGES.ME.SRC}
+            alt={INFO_CONST.IMAGES.ME.ALT}
+            className="h-full w-full object-cover"
+          />
+        </FadeIn>
 
-        <Image
-          src={INFO_CONST.IMAGES.BASEBALL.SRC}
-          alt={INFO_CONST.IMAGES.BASEBALL.ALT}
-          className="col-span-2 h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
-        />
+        <FadeIn
+          className="col-span-2 overflow-hidden rounded-lg border border-olive-950/5 shadow-sm dark:border-olive-50/5"
+          inView
+          delay={0.3}
+        >
+          <Image
+            src={INFO_CONST.IMAGES.BASEBALL.SRC}
+            alt={INFO_CONST.IMAGES.BASEBALL.ALT}
+            className="h-full w-full object-cover"
+          />
+        </FadeIn>
 
-        <Image
-          src={INFO_CONST.IMAGES.GABY.SRC}
-          alt={INFO_CONST.IMAGES.GABY.ALT}
-          className="col-span-3 h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
-        />
+        <FadeIn
+          className="col-span-3 overflow-hidden rounded-lg border border-olive-950/5 shadow-sm dark:border-olive-50/5"
+          inView
+          delay={0.4}
+        >
+          <Image
+            src={INFO_CONST.IMAGES.GABY.SRC}
+            alt={INFO_CONST.IMAGES.GABY.ALT}
+            className="h-full w-full object-cover"
+          />
+        </FadeIn>
       </div>
     </>
   );

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CardProps } from "./types";
+import { FadeIn } from "../FadeIn";
 
 export const Card = ({
   image,
@@ -8,6 +9,7 @@ export const Card = ({
   description,
   href,
   type = "image",
+  delay = 0.1,
 }: CardProps) => {
   const content = (
     <>
@@ -52,7 +54,7 @@ export const Card = ({
     "flex flex-col transition-opacity duration-300 ease-in-out can-hover:group-has-[div:hover]:opacity-75 hover:opacity-100!";
 
   return (
-    <li className="list-none">
+    <FadeIn as="li" delay={delay} inView className="list-none">
       {href && type === "image" ? (
         <Link
           href={href}
@@ -65,6 +67,6 @@ export const Card = ({
       ) : (
         <div className={cardClass}>{content}</div>
       )}
-    </li>
+    </FadeIn>
   );
 };

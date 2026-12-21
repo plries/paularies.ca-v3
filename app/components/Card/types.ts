@@ -6,4 +6,5 @@ export type CardProps = {
   description?: string;
   href?: string;
   type?: "image" | "video";
+  delay?: number;
 };
