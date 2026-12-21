@@ -4,7 +4,7 @@ export const SITE = {
   URL: "https://paularies.ca",
   NAME: "paul aries",
   DESCRIPTION:
-    "paul aries: developer + designer + artist based in vancouver bc.",
+    "paul aries · developer + designer based in vancouver bc.",
   ROUTES: ["", "/web", "/design", "/mixing", "/info"],
   SOCIALS: [
     "https://github.com/plries",
@@ -30,10 +30,13 @@ export const metadata: Metadata = {
   creator: SITE.NAME,
   keywords: [
     "paul aries",
+    "plries",
+    "nedned",
     "developer",
     "designer",
     "design engineer",
     "mixing",
+    "dj",
     "portfolio",
     "vancouver",
   ],
