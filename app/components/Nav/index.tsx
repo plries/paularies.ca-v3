@@ -10,7 +10,7 @@ export const Nav = () => {
   const hook = useNav();
 
   return (
-    <div className="group sticky top-4 z-10 w-full transform-gpu self-start">
+    <div className="group sticky top-4 z-10 w-full self-start">
       <nav className="relative flex flex-col gap-4 md:gap-2">
         <Link
           href="/"
