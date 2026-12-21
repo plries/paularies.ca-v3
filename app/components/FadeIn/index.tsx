@@ -17,7 +17,7 @@ export const FadeIn = ({
 
   return (
     <Component
-      className={className}
+      className={className + " will-change-[opacity,transform]"}
       initial={hidden}
       {...(inView
         ? { whileInView: visible, viewport: { once: true, amount: 0.2 } }
