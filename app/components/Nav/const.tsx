@@ -6,6 +6,8 @@ import {
 } from "@phosphor-icons/react";
 
 export const NAV_CONST = {
+  TITLE: "paul aries",
+
   LINKS: [
     {
       label: "web",
@@ -26,9 +28,9 @@ export const NAV_CONST = {
   ],
 
   ICONS: {
-    web: <CodeIcon size={16} />,
-    design: <BoundingBoxIcon size={16} />,
-    mixing: <HeadphonesIcon size={16} />,
-    info: <UserIcon size={16} />,
+    web: <CodeIcon size={16} aria-hidden="true" />,
+    design: <BoundingBoxIcon size={16} aria-hidden="true" />,
+    mixing: <HeadphonesIcon size={16} aria-hidden="true" />,
+    info: <UserIcon size={16} aria-hidden="true" />,
   },
 };

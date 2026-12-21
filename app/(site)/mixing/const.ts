@@ -1,6 +1,8 @@
 import { CardProps } from "@/app/components/Card/types";
 
 export const MIXING_CONST = {
+  TITLE: "mixing",
+
   PROJECTS: [
     {
       href: "https://www.youtube.com/embed/kgtefatwMHo",

@@ -7,17 +7,22 @@ import { ArrowUpRightIcon } from "@phosphor-icons/react";
 
 export const Timeline = ({ title, companies, date }: TimelineProps) => {
   return (
-    <div className="flex flex-row gap-6">
-      <p className="min-w-40 font-light text-nowrap text-olive-600 dark:text-olive-400">
+    <li className="flex flex-row gap-6">
+      <time
+        dateTime={date}
+        className="min-w-40 font-light text-nowrap text-olive-600 dark:text-olive-400"
+      >
         {date}
-      </p>
+      </time>
 
       <div className="flex flex-row flex-wrap gap-1">
         <p>{title}</p>
 
         {companies && (
           <>
-            <p className="font-light text-olive-600 dark:text-olive-400">at</p>
+            <span className="font-light text-olive-600 dark:text-olive-400">
+              at
+            </span>
 
             {companies.map((c, i) => (
               <React.Fragment key={i}>
@@ -27,17 +32,20 @@ export const Timeline = ({ title, companies, date }: TimelineProps) => {
                 >
                   {c.name}
 
-                  <ArrowUpRightIcon className="text-olive-300 transition-colors duration-300 ease-in-out group-hover:text-olive-800 dark:text-olive-600 dark:group-hover:text-olive-200" />
+                  <ArrowUpRightIcon
+                    className="text-olive-300 transition-colors duration-300 ease-in-out group-hover:text-olive-800 dark:text-olive-600 dark:group-hover:text-olive-200"
+                    aria-hidden="true"
+                  />
                 </Link>
 
-                <p className="font-light text-olive-600 dark:text-olive-400">
+                <span className="font-light text-olive-600 dark:text-olive-400">
                   {i < companies.length - 1 && " and "}
-                </p>
+                </span>
               </React.Fragment>
             ))}
           </>
         )}
       </div>
-    </div>
+    </li>
   );
 };

@@ -5,9 +5,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <div className="flex flex-col gap-4 md:grid md:grid-cols-4">
       <Nav />
 
-      <div className="flex flex-col gap-10 pb-24 md:col-span-3 md:mt-10">
+      <main className="flex flex-col gap-10 pb-24 md:col-span-3 md:mt-10">
         {children}
-      </div>
+      </main>
     </div>
   );
 }

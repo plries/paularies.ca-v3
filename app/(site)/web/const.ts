@@ -4,6 +4,8 @@ import afleuries from "@/public/images/web/afleuries.png";
 import jakhaus from "@/public/images/web/jakhaus.png";
 
 export const WEB_CONST = {
+  TITLE: "web",
+
   EXPERIENCE: [
     {
       title: "software developer / quality assurance",

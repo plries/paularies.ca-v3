@@ -1,12 +1,18 @@
 import { Card } from "@/app/components/Card";
 import { MIXING_CONST } from "./const";
 
+export { metadata } from "./metadata";
+
 export default function MixingPage() {
   return (
-    <div className="group flex flex-col gap-10">
-      {MIXING_CONST.PROJECTS.map((project, index) => (
-        <Card key={index} {...project} />
-      ))}
-    </div>
+    <>
+      <h1 className="sr-only">{MIXING_CONST.TITLE}</h1>
+
+      <div className="group flex flex-col gap-10">
+        {MIXING_CONST.PROJECTS.map((project, index) => (
+          <Card key={index} {...project} />
+        ))}
+      </div>
+    </>
   );
 }

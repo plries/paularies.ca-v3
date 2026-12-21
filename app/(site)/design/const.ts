@@ -7,6 +7,8 @@ import island from "@/public/images/design/island.jpg";
 import milkfish from "@/public/images/design/milkfish.jpg";
 
 export const DESIGN_CONST = {
+  TITLE: "design",
+
   PROJECTS: [
     {
       image: mc,

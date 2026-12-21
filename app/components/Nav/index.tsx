@@ -11,7 +11,7 @@ export const Nav = () => {
 
   return (
     <div className="group sticky top-4 z-10 w-full self-start">
-      <div className="relative flex flex-col gap-2">
+      <nav className="relative flex flex-col gap-2">
         <Link
           href="/"
           className={
@@ -23,12 +23,15 @@ export const Nav = () => {
             <PaStar />
           </span>
           <PaWordmark />
+
+          <span className="sr-only">{NAV_CONST.TITLE}</span>
         </Link>
 
-        <ul className="flex justify-between md:flex-col">
+        <ul>
           {NAV_CONST.LINKS.map((link) => (
             <li key={link.url}>
               <Link
+                aria-current={link.label === hook.section ? "page" : undefined}
                 href={link.url}
                 className={
                   "flex w-fit items-center gap-1 duration-300 ease-in-out group-has-[a:hover]:opacity-75 hover:opacity-100! " +
@@ -43,8 +46,11 @@ export const Nav = () => {
           ))}
         </ul>
 
-        <div className="mask-to-b-gradient absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-olive-50 backdrop-blur-md dark:bg-olive-950" />
-      </div>
+        <div
+          className="mask-to-b-gradient absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-olive-50 backdrop-blur-md dark:bg-olive-950"
+          aria-hidden="true"
+        />
+      </nav>
     </div>
   );
 };

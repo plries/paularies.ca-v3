@@ -5,6 +5,8 @@ import roadtrip from "@/public/images/roadtrip.jpg";
 import gaby from "@/public/images/gaby.jpg";
 
 export const INFO_CONST = {
+  TITLE: "info",
+
   DESCRIPTION: "im a design engineer who likes to make things look nice \nand a music enthusiast who probably has a concert booked within the next month \ni can also bust a move or two",
 
   IMAGES: {

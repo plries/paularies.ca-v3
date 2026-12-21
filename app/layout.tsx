@@ -1,8 +1,11 @@
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import { Wrapper } from "./components";
+import { JsonLd } from "./jsonLd";
 import { manrope, instrumentSerif, dmMono } from "./fonts";
 import "./globals.css";
+
+export { metadata, viewport } from "./metadata";
 
 export default function RootLayout({
   children,
@@ -35,6 +38,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <JsonLd />
         <Wrapper>{children}</Wrapper>
         <Analytics />
       </body>

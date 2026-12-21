@@ -1,9 +1,13 @@
 import Image from "next/image";
 import { INFO_CONST } from "./const";
 
+export { metadata } from "./metadata";
+
 export default function InfoPage() {
   return (
     <>
+      <h1 className="sr-only">{INFO_CONST.TITLE}</h1>
+
       <p className="whitespace-pre-line">{INFO_CONST.DESCRIPTION}</p>
 
       <div className="grid grid-cols-3 gap-2">

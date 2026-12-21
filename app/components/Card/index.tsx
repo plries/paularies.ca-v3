@@ -10,7 +10,7 @@ export const Card = ({
   type = "image",
 }: CardProps) => {
   const content = (
-    <>
+    <li className="list-none">
       <div className="overflow-hidden rounded-lg border border-olive-950/5 bg-olive-950/2 shadow-sm dark:border-olive-50/5 dark:bg-olive-50/2">
         {type === "image" && image && title && (
           <Image src={image} alt={title} />
@@ -22,13 +22,15 @@ export const Card = ({
             src={href}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             className="aspect-video w-full"
+            title={title}
+            loading="lazy"
           />
         )}
       </div>
 
       {description && (
         <>
-          <p
+          <h2
             className={`pt-2 font-semibold ${
               href
                 ? "underline decoration-olive-300 underline-offset-2 dark:decoration-olive-600"
@@ -36,14 +38,14 @@ export const Card = ({
             }`}
           >
             {title}
-          </p>
+          </h2>
 
           <p className="font-light text-olive-600 dark:text-olive-400">
             {description}
           </p>
         </>
       )}
-    </>
+    </li>
   );
 
   const cardClass =
@@ -52,7 +54,12 @@ export const Card = ({
   return (
     <div>
       {href && type === "image" ? (
-        <Link href={href} target="_blank" className={cardClass}>
+        <Link
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={cardClass}
+        >
           {content}
         </Link>
       ) : (
