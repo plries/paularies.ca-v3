@@ -8,7 +8,7 @@ export default function WebPage() {
     <>
       <h1 className="sr-only">{WEB_CONST.TITLE}</h1>
 
-      <ol className="flex flex-col">
+      <ol className="flex flex-col gap-2 md:gap-0">
         {WEB_CONST.EXPERIENCE.map((experience, index) => (
           <Timeline key={index} {...experience} />
         ))}

@@ -1,4 +1,4 @@
-import { Nav } from "../components";
+import { Footer, Nav } from "../components";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -7,6 +7,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
       <main className="flex flex-col gap-10 pb-24 md:col-span-3 md:mt-10">
         {children}
+
+        <Footer />
       </main>
     </div>
   );
