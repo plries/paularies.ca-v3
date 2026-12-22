@@ -16,6 +16,12 @@ export const SITE = {
     LIGHT: "#fbfbf9",
     DARK: "#0f0f0c",
   },
+  OG_IMAGE: {
+    url: "/images/shibuya.jpg",
+    width: 1000,
+    height: 714,
+    alt: "paul aries",
+  },
 };
 
 export const metadata: Metadata = {
@@ -50,11 +56,13 @@ export const metadata: Metadata = {
     siteName: SITE.NAME,
     title: SITE.NAME,
     description: SITE.DESCRIPTION,
+    images: [SITE.OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE.NAME,
     description: SITE.DESCRIPTION,
+    images: [SITE.OG_IMAGE],
   },
   robots: {
     index: true,
