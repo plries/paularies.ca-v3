@@ -54,7 +54,7 @@ export const WEB_CONST = {
     {
       image: nedphones,
       title: "nedphones",
-      description: "a personal lightweight space to showcase music",
+      description: "a personal lightweight site to showcase songs in rotation",
       href: "https://nedphones.vercel.app"
     }
   ] as CardProps[]
