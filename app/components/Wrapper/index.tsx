@@ -18,7 +18,7 @@ export const Wrapper = ({ children }: { children: React.ReactNode }) => {
       <ReactLenis root options={{ lerp: 0.05 }}>
         <div className="mx-auto min-h-screen max-w-300 p-4">{children}</div>
         <div
-          className="mask-gradient bg-greyscale-50/50 dark:bg-greyscale-950/50 pointer-events-none fixed bottom-0 left-0 h-24 w-screen backdrop-blur-md"
+          className="mask-gradient bg-greyscale-50/50 dark:bg-greyscale-950/50 pointer-events-none fixed bottom-0 left-0 h-24 w-full backdrop-blur-md"
           aria-hidden="true"
         />
       </ReactLenis>

@@ -13,6 +13,7 @@
   --font-manrope: "Hanken Grotesk", sans-serif;
   --font-instrument-serif: "Instrument Serif", serif;
   --font-dm-mono: "DM Mono", monospace;
+  --blur-2xs: 2px;
 }
 
 html {
@@ -78,7 +79,11 @@ li,
 button {
   font-size: 0.875rem;
   line-height: calc(1.3em);
-  transition: opacity 0.25s ease-in-out;
+}
+
+button:active,
+a:active {
+  scale: 0.95;
 }
 
 code {

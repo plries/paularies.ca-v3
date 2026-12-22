@@ -22,7 +22,7 @@ export default function OpengraphImage() {
       >
         <div style={{ fontSize: 96, letterSpacing: -2 }}>{SITE.NAME}</div>
         <div style={{ fontSize: 36, opacity: 0.75 }}>
-          developer + designer + artist
+          developer + designer
         </div>
       </div>
     ),

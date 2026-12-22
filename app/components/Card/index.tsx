@@ -19,7 +19,7 @@ export const Card = ({
       {description && (
         <>
           <h2
-            className={`pt-2 font-semibold ${
+            className={`pt-2 font-semibold transition-colors duration-400 ease-in-out ${
               href
                 ? "underline decoration-olive-300 underline-offset-2 dark:decoration-olive-600"
                 : ""
@@ -37,7 +37,7 @@ export const Card = ({
   );
 
   const cardClass =
-    "flex flex-col can-hover:transition-opacity can-hover:duration-300 can-hover:ease-in-out can-hover:group-has-[div:hover]:opacity-75 hover:opacity-100!";
+    "flex flex-col can-hover:transition-[opacity,filter] can-hover:duration-400 can-hover:ease-in-out can-hover:group-has-[div:hover]:opacity-75 can-hover:group-has-[div:hover]:blur-2xs hover:opacity-100! hover:blur-none! active:scale-100!";
 
   return (
     <li className="list-none">

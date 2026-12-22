@@ -9,12 +9,14 @@ export default function HomePage() {
     <>
       <h1 className="sr-only">{HOME_CONST.TITLE}</h1>
 
+      <p className="whitespace-pre-line">{HOME_CONST.DESCRIPTION}</p>
+
       <div className="grid grid-cols-3 gap-2">
         <FadeIn delay={0.1} inView>
           <Image
             src={HOME_CONST.IMAGES.TOFINO.SRC}
             alt={HOME_CONST.IMAGES.TOFINO.ALT}
-            loading="lazy"
+            loading="eager"
             className="h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
           />
         </FadeIn>
@@ -23,13 +25,11 @@ export default function HomePage() {
           <Image
             src={HOME_CONST.IMAGES.SHIBUYA.SRC}
             alt={HOME_CONST.IMAGES.SHIBUYA.ALT}
-            loading="lazy"
+            loading="eager"
             className="col-span-2 h-full w-full rounded-lg border border-olive-950/5 object-cover shadow-sm dark:border-olive-50/5"
           />
         </FadeIn>
       </div>
-
-      <p className="whitespace-pre-line">{HOME_CONST.DESCRIPTION}</p>
     </>
   );
 }

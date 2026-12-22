@@ -2,6 +2,8 @@ import {
   GithubLogoIcon,
   LinkedinLogoIcon,
   InstagramLogoIcon,
+  SunIcon,
+  MoonIcon,
 } from "@phosphor-icons/react";
 
 export const FOOTER_CONST = {
@@ -22,4 +24,17 @@ export const FOOTER_CONST = {
       URL: "https://www.instagram.com/plries/",
     },
   ],
+
+  BUTTONS: {
+    THEME: {
+      LIGHT: {
+        LABEL: "light mode",
+        ICON: <MoonIcon size={16} aria-hidden="true" />,
+      },
+      DARK: {
+        LABEL: "dark mode",
+        ICON: <SunIcon size={16} aria-hidden="true" />,
+      },
+    },
+  },
 };

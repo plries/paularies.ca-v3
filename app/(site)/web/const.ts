@@ -41,20 +41,20 @@ export const WEB_CONST = {
   PROJECTS: [
     {
       image: afleuries,
-      title: "afleuries.com",
+      title: "afleuries",
       description: "stylized modern marketing page for a live portrait artist",
       href: "https://afleuries.com",
     },
     {
       image: jakhaus,
-      title: "jakhaus.ca",
+      title: "jakhaus",
       description: "homepage and a sleek CMS for a media agency",
       href: "https://jakhaus.ca"
     },
     {
       image: nedphones,
       title: "nedphones",
-      description: "simple site to showcase my current music taste",
+      description: "a personal lightweight space to showcase music",
       href: "https://nedphones.vercel.app"
     }
   ] as CardProps[]

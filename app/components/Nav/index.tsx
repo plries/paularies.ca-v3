@@ -18,17 +18,19 @@ export const Nav = () => {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6, ease: "easeInOut" }}
       >
-        <Link
-          href="/"
-          className="flex w-fit items-center gap-2 duration-300 ease-in-out"
-        >
-          <span className="motion-safe:animate-[spin_12s_linear_infinite]">
-            <PaStar />
-          </span>
-          <PaWordmark />
+        <div className="flex items-center justify-between gap-2">
+          <Link
+            href="/"
+            className="flex w-fit items-center gap-2 duration-400 ease-in-out"
+          >
+            <span className="motion-safe:animate-[spin_12s_linear_infinite]">
+              <PaStar />
+            </span>
+            <PaWordmark />
 
-          <span className="sr-only">{NAV_CONST.TITLE}</span>
-        </Link>
+            <span className="sr-only">{NAV_CONST.TITLE}</span>
+          </Link>
+        </div>
 
         <ul className="flex flex-row justify-between md:flex-col">
           {NAV_CONST.LINKS.map((link) => (
@@ -37,7 +39,7 @@ export const Nav = () => {
                 aria-current={link.label === hook.section ? "page" : undefined}
                 href={link.url}
                 className={
-                  "can-hover:group-has-[a:hover]:opacity-75 flex w-fit items-center gap-1 duration-300 ease-in-out hover:opacity-100! " +
+                  "can-hover:group-has-[a:hover]:opacity-75 flex w-fit items-center gap-1 duration-400 ease-in-out hover:opacity-100! " +
                   (link.label === hook.section ? "opacity-100!" : "opacity-75")
                 }
               >
@@ -50,7 +52,7 @@ export const Nav = () => {
         </ul>
 
         <div
-          className="absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-gradient-to-b from-olive-50 to-transparent dark:from-olive-950"
+          className="absolute -z-10 -m-4 h-[calc(100%+2rem)] w-[calc(100%+2rem)] bg-linear-to-b from-olive-50 to-transparent transition-colors duration-400 ease-in-out dark:from-olive-950"
           aria-hidden="true"
         />
       </motion.nav>

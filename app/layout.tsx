@@ -15,7 +15,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${manrope.variable} ${instrumentSerif.variable} ${dmMono.variable} bg-olive-50 dark:bg-olive-950`}
+      className={`${manrope.variable} ${instrumentSerif.variable} ${dmMono.variable} bg-olive-50 transition-colors duration-400 ease-in-out dark:bg-olive-950`}
       suppressHydrationWarning
     >
       <head>
@@ -37,7 +37,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body>
+      <body className="transition-[filter,scale] duration-400 ease-in-out">
         <JsonLd />
         <Wrapper>{children}</Wrapper>
         <Analytics />
