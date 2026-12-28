@@ -1,4 +1,5 @@
 import { CardProps } from "@/app/components/Card/types";
+import traprave from "@/public/images/mixing/traprave.jpg";
 import septmix from "@/public/images/mixing/septmix.jpg";
 import vol1 from "@/public/images/mixing/vol1.jpg";
 import vol0 from "@/public/images/mixing/vol0.jpg";
@@ -7,6 +8,12 @@ export const MIXING_CONST = {
   TITLE: "mixing",
 
   PROJECTS: [
+    {
+      image: traprave,
+      title: "nightshfft: traprave",
+      description: "12/11/2026",
+      href: "https://on.soundcloud.com/eB5OE21RjgvT0cpv1p",
+    },
     {
       image: septmix,
       title: "september mix",
