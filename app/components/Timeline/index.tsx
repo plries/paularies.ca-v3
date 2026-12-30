@@ -5,14 +5,15 @@ import Link from "next/link";
 import { TimelineProps } from "./types";
 import { ArrowUpRightIcon } from "@phosphor-icons/react";
 
-export const Timeline = ({ title, companies, date }: TimelineProps) => {
+export const Timeline = ({ title, companies, time }: TimelineProps) => {
   return (
     <li className="flex flex-row gap-6">
       <time
-        dateTime={date}
-        className="min-w-32 font-light text-nowrap text-olive-600 dark:text-olive-400"
+        dateTime={`${time.start} - ${time.end}`}
+        className="flex min-w-32 gap-1 font-light text-nowrap text-olive-600 dark:text-olive-400"
       >
-        {date}
+        <span className="inline-block min-w-14">{time.start}</span>-
+        <span className="inline-block min-w-14 pl-1">{time.end}</span>
       </time>
 
       <div className="flex flex-row flex-wrap gap-1">

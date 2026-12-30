@@ -15,7 +15,7 @@ export const HOME_CONST = {
     },
   },
 
-  DESCRIPTION: "developer + designer \nsoftware dev @ Simuhealth\nvancouver bc",
+  DESCRIPTION: "developer + designer + creative\nvancouver bc",
 };
 
 export const NOT_FOUND_CONST = {

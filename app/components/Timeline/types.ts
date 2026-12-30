@@ -4,5 +4,8 @@ export type TimelineProps = {
     name: string;
     href: string;
   }[];
-  date: string;
+  time: {
+    start: string;
+    end: string;
+  };
 };

@@ -23,7 +23,7 @@ export const Nav = () => {
             href="/"
             className="flex w-fit items-center gap-2 duration-400 ease-in-out"
           >
-            <span className="motion-safe:animate-[spin_12s_linear_infinite]">
+            <span className="loca">
               <PaStar />
             </span>
             <PaWordmark />

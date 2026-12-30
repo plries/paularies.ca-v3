@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { INFO_CONST } from "./const";
 import { FadeIn } from "@/app/components/FadeIn";
+import { Timeline } from "@/app/components/Timeline";
 
 export { metadata } from "./metadata";
 
@@ -10,6 +11,12 @@ export default function InfoPage() {
       <h1 className="sr-only">{INFO_CONST.TITLE}</h1>
 
       <p className="whitespace-pre-line">{INFO_CONST.DESCRIPTION}</p>
+
+      <ol className="flex flex-col gap-2 md:gap-0">
+        {INFO_CONST.EXPERIENCE.map((experience, index) => (
+          <Timeline key={index} {...experience} />
+        ))}
+      </ol>
 
       <div className="grid grid-cols-3 gap-2">
         <FadeIn
